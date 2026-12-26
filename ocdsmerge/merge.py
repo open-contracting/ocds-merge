@@ -17,7 +17,7 @@ class Merger:
         """
         Initialize a reusable ``Merger`` instance for creating merged releases.
 
-        :param schema: the release schema (if not provided, will default to the latest version of OCDS)
+        :param schema: the release schema (defaults to OCDS 1.1.5)
         :param merge_rules: the merge rules (if not provided, will determine the rules from the ``schema``)
         :param rule_overrides: any rule overrides, in which keys are field paths as tuples, and values are either
             ``ocdsmerge.APPEND`` or ``ocdsmerge.MERGE_BY_POSITION``
@@ -61,7 +61,7 @@ class MergedRelease:
         Initialize a merged release.
 
         :param data: the latest copy of the merged release, if any
-        :param schema: the release schema (if not provided, will default to the latest version of OCDS)
+        :param schema: the release schema (defaults to OCDS 1.1.5)
         :param merge_rules: the merge rules (if not provided, will determine the rules from the ``schema``)
         :param rule_overrides: any rule overrides, in which keys are field paths as tuples, and values are either
             ``ocdsmerge.APPEND`` or ``ocdsmerge.MERGE_BY_POSITION``

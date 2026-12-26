@@ -1,5 +1,19 @@
+from unittest.mock import patch
+
 from ocdsmerge.rules import get_merge_rules
 from tests import schema_url, tags
+
+
+def test_default_schema():
+    with (
+        patch("ocdsmerge.util.requests.get") as get,
+        patch("ocdsmerge.rules._get_merge_rules_from_url_or_path") as load,
+    ):
+        get.return_value.text = '<a href="1__1__5/"><a href="1__2__0/">'
+        get_merge_rules()
+
+    load.assert_called_once_with(schema_url.format("1__1__5"))
+    get.assert_not_called()
 
 
 def test_get_merge_rules_1_1():

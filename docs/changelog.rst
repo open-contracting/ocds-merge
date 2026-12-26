@@ -9,6 +9,11 @@ Added
 
 -  Add support for Python 3.13, 3.14, 3.15.
 
+Changed
+~~~~~~~
+
+-  Default to the OCDS 1.1.5 release schema instead of selecting the latest published version.
+
 Removed
 ~~~~~~~
 

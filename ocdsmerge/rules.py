@@ -5,7 +5,7 @@ from typing import TYPE_CHECKING, Any
 
 import jsonref
 
-from ocdsmerge.util import get_release_schema_url, get_tags
+from ocdsmerge.util import get_release_schema_url
 
 if TYPE_CHECKING:
     from collections.abc import Generator
@@ -21,7 +21,7 @@ def get_merge_rules(schema: Schema = None) -> MergeRules:
     The key is a JSON path as a tuple, and the value is the merge rule as a string
     ("omitWhenMerged" or "wholeListMerge").
     """
-    schema = schema or get_release_schema_url(get_tags()[-1])
+    schema = schema or get_release_schema_url("1__1__5")
     if isinstance(schema, dict):
         # jsonref.JsonRef is deprecated, but used for backwards-compatibility with jsonref 0.x.
         return _get_merge_rules_from_dereferenced_schema(jsonref.JsonRef.replace_refs(schema))

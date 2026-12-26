@@ -87,7 +87,7 @@ To use a locally stored release schema (for example, to avoid remote requests), 
    # Using an absolute file path…
    merger = ocdsmerge.Merger(schema='/absolute/path/to/release-schema.json')
 
-Otherwise, to default to the release schema from the latest version of OCDS, run:
+To use the default OCDS 1.1.5 release schema, run:
 
 .. code-block:: python
 
