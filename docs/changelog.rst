@@ -17,11 +17,6 @@ Removed
 0.8.0 (2025-07-04)
 ------------------
 
-Fixed
-~~~~~
-
--  :func:`ocdsmerge.flatten.unflatten` raises :exc:`ocdsmerge.exceptions.InconsistentTypeError` if the same path is an object in one release and an array in another release.
-
 Changed
 ~~~~~~~
 
@@ -32,8 +27,18 @@ Removed
 
 -  Drop support for Python 3.8.
 
+Fixed
+~~~~~
+
+-  :func:`ocdsmerge.flatten.unflatten` raises :exc:`ocdsmerge.exceptions.InconsistentTypeError` if the same path is an object in one release and an array in another release.
+
 0.7.0 (2024-05-08)
 ------------------
+
+Added
+~~~~~
+
+-  Add PyPy support.
 
 Changed
 ~~~~~~~
@@ -45,11 +50,6 @@ Removed
 ~~~~~~~
 
 -  Drop support for Python 3.6 and 3.7.
-
-Added
-~~~~~
-
--  Add PyPy support.
 
 0.6.6 (2021-04-10)
 ------------------
@@ -78,15 +78,15 @@ Fixed
 0.6.3 (2020-01-02)
 ------------------
 
-Changed
-~~~~~~~
-
--  Improve performance of :func:`ocdsmerge.flatten.flatten`.
-
 Added
 ~~~~~
 
 -  :class:`ocdsmerge.merge.MergedRelease`: Extract :meth:`~ocdsmerge.merge.MergedRelease.flat_append` from :meth:`~ocdsmerge.merge.MergedRelease.append`, to enable custom flattening methods.
+
+Changed
+~~~~~~~
+
+-  Improve performance of :func:`ocdsmerge.flatten.flatten`.
 
 0.6.2 (2019-12-31)
 ------------------
@@ -229,15 +229,15 @@ Fixed
 0.5.3 (2019-06-26)
 ------------------
 
-Changed
-~~~~~~~
-
--  Use ``https://`` instead of ``http://`` for ``standard.open-contracting.org``.
-
 Added
 ~~~~~
 
 -  Extract the inner loops of ``merge`` and ``merge_versioned`` to ``add_release_to_compiled_release`` and ``add_release_to_versioned_release``, respectively.
+
+Changed
+~~~~~~~
+
+-  Use ``https://`` instead of ``http://`` for ``standard.open-contracting.org``.
 
 0.5.2 (2019-05-24)
 ------------------
